@@ -29,7 +29,6 @@ class Doctor extends Staff {
     int patientsSeen;
 
     Doctor(int id, String name, double salary, String specialization, double consultationFee, int patientsSeen) {
-
         super(id, name, salary);
         this.specialization = specialization;
         this.consultationFee = consultationFee;
@@ -55,9 +54,7 @@ class Doctor extends Staff {
 class Nurse extends Staff {
     String shift;
     int wardNumber;
-    Nurse(int id, String name, double salary,
-          String shift, int wardNumber) {
-
+    Nurse(int id, String name, double salary, String shift, int wardNumber) {
         super(id, name, salary);
         this.shift = shift;
         this.wardNumber = wardNumber;
@@ -68,7 +65,6 @@ class Nurse extends Staff {
         if (shift.equalsIgnoreCase("Night")) {
             return salary + 3000;
         }
-
         return salary;
     }
 
@@ -87,7 +83,6 @@ class Technician extends Staff {
     int certifications;
 
     Technician(int id, String name, double salary, String labName, int certifications) {
-
         super(id, name, salary);
         this.labName = labName;
         this.certifications = certifications;
@@ -131,16 +126,13 @@ public class HospitalStaffManagement {
             104, "Divya", 28000,
             "Day", 3
         ));
-
         System.out.println("===== HOSPITAL PAYROLL REPORT =====");
         double totalPayroll = 0;
         for (Staff s : staffList) {
             s.display();
             totalPayroll += s.calculatePay();
         }
-
         System.out.println("\n===== TOTAL PAYROLL =====");
-        System.out.println("Total Hospital Salary: " +
-                totalPayroll);
+        System.out.println("Total Hospital Salary: " + totalPayroll);
     }
 }
