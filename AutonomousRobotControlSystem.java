@@ -46,7 +46,6 @@ class ObjectDetection extends RobotModule {
     }
 }
 
-// Obstacle Avoidance Module
 class ObstacleAvoidance extends RobotModule {
 
     ObstacleAvoidance(int id) {
@@ -64,11 +63,9 @@ class ObstacleAvoidance extends RobotModule {
     }
 }
 
-// Main Class
 public class AutonomousRobotControlSystem {
 
     public static void main(String[] args) {
-
         RobotModule r1 = new Navigation(101);
         RobotModule r2 = new ObjectDetection(102);
         RobotModule r3 = new ObstacleAvoidance(103);
